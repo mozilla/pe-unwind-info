@@ -13,10 +13,10 @@ exclude = ["/fixture"]
 
 [dependencies]
 bitflags = "2"
-thiserror = "2"
+thiserror = { version = "2", default-features = false }
 zerocopy = "0.8"
 zerocopy-derive = "0.8"
-arrayvec = "0.7"
+arrayvec = { version = "0.7", default-features = false }
 
 [dev-dependencies]
 hex-literal = "1"
