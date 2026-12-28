@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+* Fix dependencies to not pull in `std`. Thanks @eugeniodepalo!
 
 ## [0.6.1] - 2026-09-08
 * Fix chained unwind info parsing, which regressed with the zerocopy update. Thanks @jimbomcb!
