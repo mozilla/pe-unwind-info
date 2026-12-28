@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+## [0.6.2] - 2026-12-28
 * Fix dependencies to not pull in `std`. Thanks @eugeniodepalo!
 
 ## [0.6.1] - 2026-09-08
@@ -38,7 +40,8 @@
 ## [0.1.0] - 2023-07-25
 * Initial release.
 
-[Unreleased]: https://github.com/mozilla/pe-unwind-info/compare/0.6.1...HEAD
+[Unreleased]: https://github.com/mozilla/pe-unwind-info/compare/0.6.2...HEAD
+[0.6.2]: https://github.com/mozilla/pe-unwind-info/compare/0.6.1...0.6.2
 [0.6.1]: https://github.com/mozilla/pe-unwind-info/compare/0.6.0...0.6.1
 [0.6.0]: https://github.com/mozilla/pe-unwind-info/compare/0.5.0...0.6.0
 [0.5.0]: https://github.com/mozilla/pe-unwind-info/compare/0.4.0...0.5.0
